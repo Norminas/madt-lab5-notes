@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Užrašai</string>
+    <string name="json_file">JSON failas</string>
+    <string name="sync">Sinchronizuoti</string>
+    <string name="sync_title">Perkelti SQLite pakeitimus į JSON?</string>
+    <string name="sync_message">Nauji SQLite užrašai bus nukopijuoti. Atitinkami užrašai JSON faile bus perrašyti kartu su visais ten atliktais pakeitimais. Tik JSON faile esantys užrašai išliks.</string>
+    <string name="sync_success">SQLite užrašai sinchronizuoti su JSON failu</string>
+    <string name="sync_error">Nepavyko sinchronizuoti užrašų. Patikrinkite abi saugyklas ir bandykite dar kartą.</string>
+    <string name="new_note">Naujas užrašas</string>
+    <string name="no_notes">Užrašų dar nėra</string>
+    <string name="empty_hint">Užrašai saugomi tik šiame įrenginyje.</string>
+    <string name="load_error">Nepavyko perskaityti užrašų.</string>
+    <string name="retry">Bandyti dar kartą</string>
+    <string name="back">Grįžti į užrašus</string>
+    <string name="save">Išsaugoti</string>
+    <string name="note_title">Pavadinimas</string>
+    <string name="note_content">Rašykite čia…</string>
+    <string name="title_required">Įveskite pavadinimą</string>
+    <string name="content_required">Įveskite tekstą</string>
+    <string name="delete">Ištrinti</string>
+    <string name="delete_title">Ištrinti užrašą?</string>
+    <string name="delete_message">Užrašas bus ištrintas tik iš saugyklos „%1$s“. Šio veiksmo atšaukti negalėsite.</string>
+    <string name="discard_title">Atsisakyti pakeitimų?</string>
+    <string name="discard">Atsisakyti</string>
+    <string name="cancel">Atšaukti</string>
+    <string name="save_error">Nepavyko išsaugoti užrašo. Bandykite dar kartą.</string>
+    <string name="delete_error">Nepavyko ištrinti užrašo. Bandykite dar kartą.</string>
+    <string name="note_unavailable">Šis užrašas nebepasiekiamas.</string>
+</resources>

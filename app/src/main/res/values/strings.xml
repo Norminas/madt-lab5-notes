@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Notes</string>
+    <string name="sqlite" translatable="false">SQLite</string>
+    <string name="json_file">JSON file</string>
+    <string name="sync">Sync</string>
+    <string name="sync_title">Sync SQLite to JSON?</string>
+    <string name="sync_message">New SQLite notes will be copied. Matching notes in the JSON file will be replaced, including any edits there. Notes found only in JSON will stay.</string>
+    <string name="sync_success">SQLite notes synced to JSON</string>
+    <string name="sync_error">Couldn’t sync notes. Check both storage locations and try again.</string>
+    <string name="new_note">New note</string>
+    <string name="no_notes">No notes yet</string>
+    <string name="empty_hint">Notes saved here stay on this device.</string>
+    <string name="load_error">Couldn’t read these notes.</string>
+    <string name="retry">Try again</string>
+    <string name="back">Back to notes</string>
+    <string name="save">Save</string>
+    <string name="note_title">Title</string>
+    <string name="note_content">Write your note…</string>
+    <string name="title_required">Enter a title</string>
+    <string name="content_required">Enter some text</string>
+    <string name="delete">Delete</string>
+    <string name="delete_title">Delete note?</string>
+    <string name="delete_message">This note will be deleted from %1$s only. You can’t undo this.</string>
+    <string name="discard_title">Discard changes?</string>
+    <string name="discard">Discard</string>
+    <string name="cancel">Cancel</string>
+    <string name="save_error">Couldn’t save your note. Try again.</string>
+    <string name="delete_error">Couldn’t delete this note. Try again.</string>
+    <string name="note_unavailable">This note is no longer available.</string>
+</resources>
